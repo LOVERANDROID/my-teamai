@@ -1,0 +1,48 @@
+username: wei.zheng
+updatedAt: 2026-12-05T17:28:37.704Z
+skills: {}
+interventions:
+  sessions: 2
+  interrupt: 0
+  toolReject: 0
+  correction: 0
+prompts: 1
+tokens:
+  input: 237454
+  output: 21894
+  cacheRead: 3981568
+  cacheCreation: 0
+daily:
+  2026-12-05:
+    sessionsEnded: 2
+    sessionsSucceeded: 2
+    promptTurns: 1
+    durationMs: 73917
+    sessionsCorrected: 0
+    pricedRequests: 0
+    costMicros: 0
+    cacheReadTokens: 3981568
+    cacheEligibleInputTokens: 4219022
+attended:
+  interventions:
+    sessions: 2
+    interrupt: 0
+    toolReject: 0
+    correction: 0
+  prompts: 1
+  tokens:
+    input: 237454
+    output: 21894
+    cacheRead: 3981568
+    cacheCreation: 0
+  daily:
+    2026-12-05:
+      sessionsEnded: 2
+      sessionsSucceeded: 2
+      promptTurns: 1
+      durationMs: 73917
+      sessionsCorrected: 0
+      pricedRequests: 0
+      costMicros: 0
+      cacheReadTokens: 3981568
+      cacheEligibleInputTokens: 4219022
