@@ -1,76 +1,78 @@
 username: wei.zheng
-updatedAt: 2026-12-11T15:21:49.245Z
+updatedAt: 2026-12-21T15:57:16.759Z
 skills: {}
 interventions:
-  sessions: 3
+  sessions: 4
   interrupt: 0
   toolReject: 0
   correction: 0
-prompts: 10
+prompts: 15
 tokens:
-  input: 793582
-  output: 55755
-  cacheRead: 12312832
+  input: 1038049
+  output: 114402
+  cacheRead: 21045760
   cacheCreation: 0
 daily:
   2026-12-05:
     sessionsEnded: 2
     sessionsSucceeded: 2
-    promptTurns: 9
-    durationMs: 1801534
+    promptTurns: 13
+    durationMs: 3227228
     sessionsCorrected: 0
     pricedRequests: 0
     costMicros: 0
-    cacheReadTokens: 12299520
-    cacheEligibleInputTokens: 13072348
+    cacheReadTokens: 21032448
+    cacheEligibleInputTokens: 22049743
   2026-12-11:
     sessionsEnded: 1
     sessionsSucceeded: 1
     promptTurns: 1
     durationMs: 27141
     sessionsCorrected: 0
-    pricedRequests: 0
-    costMicros: 0
+    pricedRequests: 81
+    costMicros: 196117
     cacheReadTokens: 13312
     cacheEligibleInputTokens: 34066
+    priceVersion: litellm-2026-10-31-b264711
 attended:
   interventions:
-    sessions: 3
+    sessions: 4
     interrupt: 0
     toolReject: 0
     correction: 0
-  prompts: 10
+  prompts: 15
   tokens:
-    input: 793582
-    output: 55755
-    cacheRead: 12312832
+    input: 1038049
+    output: 114402
+    cacheRead: 21045760
     cacheCreation: 0
   daily:
     2026-12-05:
       sessionsEnded: 2
       sessionsSucceeded: 2
-      promptTurns: 9
-      durationMs: 1801534
+      promptTurns: 13
+      durationMs: 3227228
       sessionsCorrected: 0
       pricedRequests: 0
       costMicros: 0
-      cacheReadTokens: 12299520
-      cacheEligibleInputTokens: 13072348
+      cacheReadTokens: 21032448
+      cacheEligibleInputTokens: 22049743
     2026-12-11:
       sessionsEnded: 1
       sessionsSucceeded: 1
       promptTurns: 1
       durationMs: 27141
       sessionsCorrected: 0
-      pricedRequests: 0
-      costMicros: 0
+      pricedRequests: 81
+      costMicros: 196117
       cacheReadTokens: 13312
       cacheEligibleInputTokens: 34066
+      priceVersion: litellm-2026-10-31-b264711
 outcomes:
   attended:
     none:
-      sessions: 1
+      sessions: 3
       tokens:
-        input: 19917
-        output: 548
+        input: 1038049
+        output: 114402
       interventions: 0
